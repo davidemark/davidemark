@@ -8,6 +8,7 @@ Open to relocation.
 
 - **[Banchina](https://github.com/davidemark/banchina)**: shift and service-sheet management for a real mooring crew. Self-hosted web app in Go, SQLite and HTMX.
 - **[Pinolo](https://github.com/davidemark/pinolo)**: Telegram assistant that turns messages into actions with a local LLM (Ollama) and tool-calling. TypeScript, Fastify and PostgreSQL.
+- **JobFinch**: job radar that reads public job feeds, scores each posting against a skills profile and sends an email digest. Java 25, Spring Boot, Spring Modulith, PostgreSQL, Kafka and Podman, with tests and CI on GitHub Actions. Repo coming soon.
 - **[nixos-config](https://github.com/davidemark/nixos-config)**: one Nix flake for every machine I run, with shared modules and home-manager.
 
 ## Stack
